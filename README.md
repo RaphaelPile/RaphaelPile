@@ -1,10 +1,9 @@
 ### Hi there 👋, I'm Raphaël
 
-#### I am a French Lecturer-Researcher with a great interest in reproducibility and open-science issues. 
+#### I am a French Data Engineer (changing careers after a few years in research)
 
-- 🔭 I’m currently working on numerical methods for mechanical and electrical engineering.
-- 🌱 Mainly working with **python**
-- 🤔 I’m looking for contributors to the [Pyleecan software](https://github.com/Eomys/pyleecan)
+- 🔭 I’m currently working on Processing and Analysis of Land Data at CEREMA.
+- 🌱 Mainly working with **SQL, DBT, python**
 - 😄 Pronouns: He
 - ‍🎓 PhD in electrical engineering, MSc in aeronautical engineering and MSc in applied & fundamental mathematics. 
 - ❔  Fun fact: I am the person who proposed the acronym PYLEECAN at the origin of the project. 
